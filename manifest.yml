@@ -11,3 +11,5 @@ applications:
     health-check-type: http
     health-check-http-endpoint: /health
     timeout: 180
+    services:
+      - mcp-servers-db  # Your HANA service instance name
