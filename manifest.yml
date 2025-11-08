@@ -1,0 +1,13 @@
+applications:
+  - name: btp-mcp-server
+    memory: 512M
+    disk_quota: 512M
+    instances: 1
+    random-route: true
+    buildpacks:
+      - nodejs_buildpack
+    env:
+      NODE_ENV: production
+    health-check-type: http
+    health-check-http-endpoint: /health
+    timeout: 180

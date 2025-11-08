@@ -1,0 +1,11 @@
+ID,title,description,status,createdAt
+550e8400-e29b-41d4-a716-446655440001,Setup Development Environment,Install Node.js and SAP CAP tools,DONE,2024-01-15T10:30:00Z
+550e8400-e29b-41d4-a716-446655440002,Database Schema Design,Design database schema for Tasks entity,IN_PROGRESS,2024-01-16T09:00:00Z
+550e8400-e29b-41d4-a716-446655440003,Implement MCP Server,Create MCP server with HTTP transport,IN_PROGRESS,2024-01-17T14:20:00Z
+550e8400-e29b-41d4-a716-446655440004,Write Unit Tests,Add test cases for all CAP services,OPEN,2024-01-18T11:45:00Z
+550e8400-e29b-41d4-a716-446655440005,Deploy to Cloud Foundry,Configure and deploy application to BTP,OPEN,2024-01-19T08:00:00Z
+550e8400-e29b-41d4-a716-446655440006,API Documentation,Create API documentation for MCP tools,OPEN,2024-01-20T13:30:00Z
+550e8400-e29b-41d4-a716-446655440007,Security Configuration,Implement authentication and authorization,OPEN,2024-01-21T10:00:00Z
+550e8400-e29b-41d4-a716-446655440008,Performance Testing,Load test the MCP endpoints,OPEN,2024-01-22T15:15:00Z
+550e8400-e29b-41d4-a716-446655440009,Integration with Frontend,Connect React frontend to MCP server,IN_PROGRESS,2024-01-23T09:30:00Z
+550e8400-e29b-41d4-a716-446655440010,User Acceptance Testing,Conduct UAT with stakeholders,OPEN,2024-01-24T14:00:00Z
